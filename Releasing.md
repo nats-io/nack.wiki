@@ -1,6 +1,6 @@
 ## Releasing
 
-```
+```sh
 # Create a builder for the Docker images
 docker buildx create --name mybuilder --use --bootstrap
 
